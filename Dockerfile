@@ -49,10 +49,10 @@ RUN git clone --depth 1 https://github.com/AstroNvim/template ~/.config/nvim && 
     rm -rf ~/.config/nvim/.git
 
 # Create directory for projects (there should be mounted from host).
-RUN mkdir -p /root/workspace
+RUN mkdir -p /workspace
 
 # Set default location after container startup.
-WORKDIR /root/workspace
+WORKDIR /workspace
 
 RUN nvim --headless -c 'luafile ~/.config/nvim/init.lua' -c 'qa'
 
